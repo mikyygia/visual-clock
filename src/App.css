@@ -1,0 +1,36 @@
+html {
+    background-image: url("./assets/beach.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.circle {
+    height: 400px;
+    width: 400px;
+    border: 10px solid black;
+    border-radius: 500px;
+    padding: 20px;
+}
+
+.hand-hour, .hand-minutes {
+    background-color: black;
+    width: 8px;
+}
+
+.hand-hour {
+    height: 200px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: bottom center;
+}
