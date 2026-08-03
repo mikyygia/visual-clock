@@ -1,4 +1,5 @@
 html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-image: url("./assets/beach.jpg");
     background-size: cover;
     background-repeat: no-repeat;
@@ -9,6 +10,7 @@ html {
 
 .container {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     height: 100vh;
@@ -20,17 +22,32 @@ html {
     border: 10px solid black;
     border-radius: 500px;
     padding: 20px;
+    position: relative;
 }
 
-.hand-hour, .hand-minutes {
+div {
+    margin: 0;
+    padding: 0;
+}
+
+.hand-hour, .hand-minutes, .hand-seconds {
     background-color: black;
     width: 8px;
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: bottom center;
 }
 
 .hand-hour {
-    height: 200px;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform-origin: bottom center;
+    height: 120px;
+}
+
+.hand-minutes {
+    height: 190px;
+}
+
+.hand-seconds {
+    width: 5px;
+    height: 190px;
 }
